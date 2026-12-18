@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevOps Cloud AI — How Development and DevOps Work Together</title>
+  <meta name="description" content="A public learning platform by Ammar Ahmad explaining how the development process and DevOps work together, connected live to GitHub repositories.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="DevOps Cloud AI home">
+      <span class="brand-mark" aria-hidden="true">∞</span>
+      <span>DevOps Cloud AI</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#roadmap">Roadmap</a>
+      <a href="#paths">Learning paths</a>
+      <a href="#labs">Labs</a>
+      <a href="#lifecycle">Lifecycle</a>
+      <a href="#repositories">GitHub repositories</a>
+      <a href="https://devopscloudai.lovable.app/" target="_blank" rel="noopener">Live platform</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Build. Automate. Scale. · By Ammar Ahmad</p>
+      <h1>Master DevOps, cloud and AI infrastructure</h1>
+      <p class="lede">
+        DevOps Cloud AI is an e-learning platform and one continuous journey — from Linux
+        fundamentals to production Kubernetes, cloud architecture, GitOps, observability and
+        AI infrastructure. Nine stages, 170 modules, 406 hours, twelve learning paths and
+        hands-on labs, instead of isolated courses.
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="https://devopscloudai.lovable.app/" target="_blank" rel="noopener">Open the live platform</a>
+        <a class="button" href="#roadmap">Explore the roadmap</a>
+        <a class="button" href="#repositories">See live GitHub repositories</a>
+      </div>
+      <dl class="stats" aria-label="GitHub statistics">
+        <div><dt id="stat-repos">–</dt><dd>public repositories</dd></div>
+        <div><dt id="stat-stars">–</dt><dd>total stars</dd></div>
+        <div><dt id="stat-languages">–</dt><dd>languages used</dd></div>
+      </dl>
+    </section>
+
+    <section id="roadmap" class="section">
+      <h2>Your engineering journey</h2>
+      <p class="section-intro">Nine connected stages, from fundamentals to production. Systems first, production shaped, security by default.</p>
+      <div class="principles">
+        <article><h3>01 · Foundations</h3><p>Beginner · 24 modules · 56h<br>Linux internals, networking, Git and operating system fundamentals.</p></article>
+        <article><h3>02 · DevOps Core</h3><p>Beginner · 18 modules · 42h<br>Build systems, CI/CD, artefacts, environments and deployment strategy.</p></article>
+        <article><h3>03 · Cloud Engineering</h3><p>Intermediate · 26 modules · 64h<br>AWS first, then Azure and GCP: identity, compute, networking, storage, serverless.</p></article>
+        <article><h3>04 · Infrastructure as Code</h3><p>Intermediate · 16 modules · 38h<br>Declarative infrastructure with Terraform, configuration with Ansible.</p></article>
+        <article><h3>05 · Kubernetes</h3><p>Advanced · 28 modules · 72h<br>From pods to production clusters: workloads, networking, storage, security.</p></article>
+        <article><h3>06 · GitOps</h3><p>Advanced · 12 modules · 28h<br>Git as the single source of truth, reconciled by Argo CD and Flux.</p></article>
+        <article><h3>07 · Observability</h3><p>Advanced · 15 modules · 34h<br>Metrics, logs and traces, SLOs and meaningful alerting.</p></article>
+        <article><h3>08 · DevSecOps</h3><p>Advanced · 14 modules · 32h<br>Scanning, secrets, policy as code and hardened clusters.</p></article>
+        <article><h3>09 · Production Engineering</h3><p>Expert · 17 modules · 40h<br>Reliability, scale and cost: SRE practice that keeps production alive.</p></article>
+      </div>
+    </section>
+
+    <section id="paths" class="section">
+      <h2>Pick the engineer you want to become</h2>
+      <p class="section-intro">Twelve role-based paths sequence the stages that matter for each role.</p>
+      <div class="principles">
+        <article><h3>Linux Engineer</h3><p>Beginner · 24 modules · 56h</p></article>
+        <article><h3>DevOps Engineer</h3><p>Intermediate · 62 modules · 148h</p></article>
+        <article><h3>Cloud Engineer</h3><p>Intermediate · 48 modules · 118h</p></article>
+        <article><h3>Kubernetes Engineer</h3><p>Advanced · 40 modules · 96h</p></article>
+        <article><h3>Platform Engineer</h3><p>Advanced · 54 modules · 132h</p></article>
+        <article><h3>Site Reliability Engineer</h3><p>Expert · 46 modules · 112h</p></article>
+        <article><h3>DevSecOps Engineer</h3><p>Advanced · 38 modules · 88h</p></article>
+        <article><h3>Cloud Architect</h3><p>Expert · 58 modules · 144h</p></article>
+        <article><h3>CI/CD Engineer</h3><p>Intermediate · 28 modules · 72h</p></article>
+        <article><h3>Infrastructure Automation Engineer</h3><p>Intermediate · 30 modules · 78h</p></article>
+        <article><h3>Cloud Security Engineer</h3><p>Advanced · 32 modules · 84h</p></article>
+        <article><h3>Observability Engineer</h3><p>Advanced · 28 modules · 72h</p></article>
+      </div>
+    </section>
+
+    <section id="labs" class="section">
+      <h2>Hands-on labs: run the commands</h2>
+      <p class="section-intro">Every stage ships guided labs with objectives, environments, validation steps and expected output.</p>
+      <div class="principles">
+        <article><h3>Deploy EC2 and harden SSH</h3><p>Beginner · Cloud Engineering<br>Private subnet, bastion access, key-only authentication.</p></article>
+        <article><h3>Build and scan a Docker image</h3><p>Intermediate · DevSecOps<br>Multi-stage builds with a Trivy CVE gate.</p></article>
+        <article><h3>Ship to Kubernetes with Helm</h3><p>Advanced · Kubernetes<br>Charts, probes, resource limits and rollback.</p></article>
+        <article><h3>Provision a VPC with Terraform</h3><p>Intermediate · Infrastructure as Code<br>Reusable modules for production networking.</p></article>
+        <article><h3>Prometheus and Grafana</h3><p>Advanced · Observability<br>Wire metrics and dashboards to a live workload.</p></article>
+        <article><h3>Tools you will operate</h3><p>Linux · Bash · Git · Docker · Kubernetes · Helm · Terraform · Ansible · AWS · Argo CD · Prometheus · Grafana · Trivy · Vault · Nginx</p></article>
+      </div>
+      <p><a href="https://devopscloudai.lovable.app/labs" target="_blank" rel="noopener">Browse labs on the live platform</a></p>
+    </section>
+
+    <section id="lifecycle" class="section">
+      <h2>The DevOps lifecycle</h2>
+      <p class="section-intro">
+        Select a stage to see what happens, who works together, and which tools help.
+        The loop never ends: monitoring and user feedback feed straight back into planning.
+      </p>
+      <div class="lifecycle" role="tablist" aria-label="DevOps lifecycle stages" id="stage-tabs"></div>
+      <article class="stage-card" id="stage-card" aria-live="polite"></article>
+    </section>
+
+    <section id="pipeline" class="section">
+      <h2>CI/CD: from a commit to production</h2>
+      <ol class="pipeline">
+        <li><strong>Push code</strong><span>A developer opens a pull request with a small change.</span></li>
+        <li><strong>Build</strong><span>CI builds one versioned artefact or container image.</span></li>
+        <li><strong>Test &amp; scan</strong><span>Automated tests, linting and security checks run.</span></li>
+        <li><strong>Review</strong><span>Teammates review code, reliability and rollback plans.</span></li>
+        <li><strong>Merge</strong><span>The change joins the main branch.</span></li>
+        <li><strong>Deploy</strong><span>The same artefact goes to staging, then production.</span></li>
+        <li><strong>Monitor &amp; learn</strong><span>Metrics, logs and feedback shape the next iteration.</span></li>
+      </ol>
+      <div class="principles">
+        <article>
+          <h3>Small changes, often</h3>
+          <p>Frequent small releases are easier to test, review and roll back than rare big ones.</p>
+        </article>
+        <article>
+          <h3>Automate the repeatable</h3>
+          <p>Builds, tests, infrastructure and deployments are code — versioned and reviewed.</p>
+        </article>
+        <article>
+          <h3>You build it, you run it</h3>
+          <p>Teams that own a service in production design it to be observable and resilient.</p>
+        </article>
+        <article>
+          <h3>AI assists, humans decide</h3>
+          <p>AI can explain failures and draft changes, but every change passes the same review path.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="repositories" class="section">
+      <h2>Connected GitHub repositories</h2>
+      <p class="section-intro">
+        This section connects live to the public GitHub API for
+        <a href="https://github.com/Ammar1Ahmad" target="_blank" rel="noopener">@Ammar1Ahmad</a>.
+        New public repositories appear here automatically.
+      </p>
+      <div class="repo-controls">
+        <label>
+          Search repositories
+          <input id="repo-search" type="search" placeholder="e.g. devops, ai, leetcode" autocomplete="off">
+        </label>
+        <label>
+          Language
+          <select id="repo-language"><option value="">All languages</option></select>
+        </label>
+      </div>
+      <p id="repo-status" class="repo-status" role="status">Loading repositories from GitHub…</p>
+      <div id="repo-grid" class="repo-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>DevOps Cloud AI — built in public by <a href="https://github.com/Ammar1Ahmad" target="_blank" rel="noopener">Ammar Ahmad</a>.</p>
+    <p>Plan → Code → Build → Test → Release → Deploy → Operate → Monitor → Learn → Plan…</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
